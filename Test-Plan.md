@@ -1,4 +1,6 @@
 Welcome to the adblockplusui wiki!
+
+
 Check json syntax in json validator
 {
 id: "1",
